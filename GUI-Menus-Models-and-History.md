@@ -21,6 +21,7 @@
 | **Spoken Responses Button** (`speaker.wave.2`) | — | Toggles automatic sentence-by-sentence Text-to-Speech (`AVSpeechSynthesizer`) for assistant replies, or stops active speech. |
 | **Appearance Toggle** (Sun / Moon) | `⇧ ⌘ D` | Quickly toggles between Light and Dark mode (or pick System/Light/Dark in **View** or **Settings**). |
 | **Media Manager Button** (`photo.stack`) | `⇧ ⌘ I` | Opens the dedicated **Media Manager** studio window (`Tools → Media → Manager…`). |
+| **Music Studio Button** (`music.note.list`) | `⇧ ⌘ M` | Opens the multi-model 100% Swift **Music Studio** window (`Tools → Media → Music Studio…`) for local Metal & Cloud Lyria song generation. |
 | **Memory Manager Button** (`doc.text`) | `⌘ M` | Opens the persistent Markdown (`.md`) Memory editor (`MEMORY.md` and custom topic files). |
 | **History Button** (`clock.arrow.circlepath`) | `⌘ Y` | Opens the **History Manager** (saved Conversations + chronological Tool Calls audit log). |
 | **Settings Button** (`gearshape`) | `⌘ ,` | Opens **Settings & Models** (Appearance, Storage Locations, Voice, External APIs, Antigravity `agy` CLI, Built-in & External MCP Servers, and Model Downloader). |
@@ -91,6 +92,7 @@ The right panel adapts automatically to the active mode and backend:
 ### 5. Dedicated Studio Windows & Settings (`⌘,`)
 
 - **Media Manager (`Tools → Media → Manager…` / `⇧⌘I`):** Full-featured image generation studio and searchable library (`~/Documents/Zigvee/media/` by default). Preview selected artwork, **double-click** to open in the full-screen lightbox or macOS Preview, **Attach** to chat, **Copy**, **Reuse** prompt, **Reveal in Finder**, **Delete**, or download local diffusion models.
+- **Music Studio (`Tools → Media → Music Studio…` / `⇧⌘M`):** Multi-model 100% Swift vocal & instrumental song studio (`~/Documents/Zigvee/music/`). Pick between **ACE-Step v1.5 Turbo / Base / SFT**, **Stable Audio Open Small**, **MusicGen Small**, **DiffRhythm DiT** (all running natively on Apple Silicon Metal via `mlx-swift`), **Google Lyria 4 / 3.5 / 3 Pro / 3 Clip** (Gemini API), or **External MCP Music Servers** with customizable song length (`1s–5:00`), presets, singer profiles, lyrics, cover art, and `.m4a`/`.wav` export. See **[[Music Studio|Music-Studio]]**.
 - **Swift `.gguf` Trainer (`Tools → LLM → Train…` / `⇧⌘T`):** Train your own custom Llama-architecture `.gguf` model 100% natively in Swift + Apple Accelerate BLAS from pasted text, `.txt`/`.md`/`.jsonl`, Markdown Memory, or Chat History, with live loss chart, live generation preview, and direct GGUF v3 export & load on Metal.
 - **Settings & Models (`⌘,`):**
   - **Appearance, Chat & Memory Settings:** System/Light/Dark appearance, default Temperature, Thinking, Tool-Calling, Auto-Approve Memory Saves.
@@ -127,6 +129,7 @@ The right panel adapts automatically to the active mode and backend:
 ### Tools Menu
 - **History… (`⌘Y`)** — Browse, Resume, Export, Import, or Delete saved conversations, and inspect the chronological **Tool Calls** audit log.
 - **Media → Manager… (`⇧⌘I`)** — Opens the AI Image Generation & Media Library studio window.
+- **Media → Music Studio… (`⇧⌘M`)** — Opens the multi-model 100% Swift Music Studio window.
 - **LLM → Train… (`⇧⌘T`)** — Opens the 100% Swift `.gguf` Model Trainer window.
 - **Memory Files (`.md`)… (`⌘M`)** — Opens the persistent Markdown memory manager.
 - **Open Memory Folder in Finder** — Reveals your configured Markdown memory folder.
@@ -161,6 +164,7 @@ The right panel adapts automatically to the active mode and backend:
 | `⌘ \` | Show / Hide Conversations, Folders & `#tags` Sidebar |
 | `⌥ ⌘ \` | Show / Hide Right Adaptive Model / Media Controls Panel |
 | `⇧ ⌘ I` | Open Media Manager Studio (`Tools → Media → Manager`) |
+| `⇧ ⌘ M` | Open Multi-Model Music Studio (`Tools → Media → Music Studio`) |
 | `⇧ ⌘ T` | Open Swift `.gguf` Trainer Studio (`Tools → LLM → Train`) |
 | `⌘ U` | Attach Files (Text, Code, PDF, Vision Images) |
 | `⇧ ⌘ N` | Create New Color-Coded Conversation Folder |
