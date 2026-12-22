@@ -20,7 +20,8 @@
 | **Voice / Mic Button** (`mic` / `mic.fill`) | `⌘ L` | Starts or stops live macOS microphone speech-to-text dictation directly into the composer (shown when Microphone is enabled in Settings). |
 | **Spoken Responses Button** (`speaker.wave.2`) | — | Toggles automatic sentence-by-sentence Text-to-Speech (`AVSpeechSynthesizer`) for assistant replies, or stops active speech. |
 | **Appearance Toggle** (Sun / Moon) | `⇧ ⌘ D` | Quickly toggles between Light and Dark mode (or pick System/Light/Dark in **View** or **Settings**). |
-| **Media Manager Button** (`photo.stack`) | `⇧ ⌘ I` | Opens the dedicated **Media Manager** studio window (`Tools → Media → Manager…`). |
+| **Picture Studio Button** (`photo.stack`) | `⇧ ⌘ I` | Opens the dedicated **Picture Studio** window (`Tools → Media → Picture Studio…`). |
+| **Video Studio Button** (`film.stack`) | `⇧ ⌘ V` | Opens the multi-model 100% Swift **Video Studio** window (`Tools → Media → Video Studio…`) for Metal Storyboard, Image-to-Video, Google Veo, OpenAI Sora & MCP video generation. |
 | **Music Studio Button** (`music.note.list`) | `⇧ ⌘ M` | Opens the multi-model 100% Swift **Music Studio** window (`Tools → Media → Music Studio…`) for local Metal & Cloud Lyria song generation. |
 | **Memory Manager Button** (`doc.text`) | `⌘ M` | Opens the persistent Markdown (`.md`) Memory editor (`MEMORY.md` and custom topic files). |
 | **History Button** (`clock.arrow.circlepath`) | `⌘ Y` | Opens the **History Manager** (saved Conversations + chronological Tool Calls audit log). |
@@ -91,7 +92,8 @@ The right panel adapts automatically to the active mode and backend:
 
 ### 5. Dedicated Studio Windows & Settings (`⌘,`)
 
-- **Media Manager (`Tools → Media → Manager…` / `⇧⌘I`):** Full-featured image generation studio and searchable library (`~/Documents/Zigvee/media/` by default). Preview selected artwork, **double-click** to open in the full-screen lightbox or macOS Preview, **Attach** to chat, **Copy**, **Reuse** prompt, **Reveal in Finder**, **Delete**, or download local diffusion models.
+- **Picture Studio (`Tools → Media → Picture Studio…` / `⇧⌘I`):** Full-featured image generation studio and searchable library (`~/Documents/Zigvee/media/` by default). Preview selected artwork, **double-click** to open in the full-screen lightbox or macOS Preview, **Attach** to chat, **Copy**, **Reuse** prompt, **Reveal in Finder**, **Delete**, or download local diffusion models.
+- **Video Studio (`Tools → Media → Video Studio…` / `⇧⌘V`):** Multi-model 100% Swift video studio (`~/Documents/Zigvee/videos/`). Render local Apple Silicon Metal H.264 storyboards & image-to-video clips (combining Picture Studio frames & Music Studio soundtracks), or generate via **Google Veo 3.1/3.0/2.0**, **OpenAI Sora 2/2 Pro**, or **External MCP Video Servers**, with built-in `AVKit` playback. See **[[Video Studio|Video-Studio]]**.
 - **Music Studio (`Tools → Media → Music Studio…` / `⇧⌘M`):** Multi-model 100% Swift vocal & instrumental song studio (`~/Documents/Zigvee/music/`). Pick between **ACE-Step v1.5 Turbo / Base / SFT**, **Stable Audio Open Small**, **MusicGen Small**, **DiffRhythm DiT** (all running natively on Apple Silicon Metal via `mlx-swift`), **Google Lyria 4 / 3.5 / 3 Pro / 3 Clip** (Gemini API), or **External MCP Music Servers** with customizable song length (`1s–5:00`), presets, singer profiles, lyrics, cover art, and `.m4a`/`.wav` export. See **[[Music Studio|Music-Studio]]**.
 - **Swift `.gguf` Trainer (`Tools → LLM → Train…` / `⇧⌘T`):** Train your own custom Llama-architecture `.gguf` model 100% natively in Swift + Apple Accelerate BLAS from pasted text, `.txt`/`.md`/`.jsonl`, Markdown Memory, or Chat History, with live loss chart, live generation preview, and direct GGUF v3 export & load on Metal.
 - **Settings & Models (`⌘,`):**
@@ -128,7 +130,8 @@ The right panel adapts automatically to the active mode and backend:
 
 ### Tools Menu
 - **History… (`⌘Y`)** — Browse, Resume, Export, Import, or Delete saved conversations, and inspect the chronological **Tool Calls** audit log.
-- **Media → Manager… (`⇧⌘I`)** — Opens the AI Image Generation & Media Library studio window.
+- **Media → Picture Studio… (`⇧⌘I`)** — Opens the AI Image Generation & Picture Library studio window.
+- **Media → Video Studio… (`⇧⌘V`)** — Opens the multi-model 100% Swift Video Studio window.
 - **Media → Music Studio… (`⇧⌘M`)** — Opens the multi-model 100% Swift Music Studio window.
 - **LLM → Train… (`⇧⌘T`)** — Opens the 100% Swift `.gguf` Model Trainer window.
 - **Memory Files (`.md`)… (`⌘M`)** — Opens the persistent Markdown memory manager.
@@ -163,7 +166,8 @@ The right panel adapts automatically to the active mode and backend:
 | `⌘ N` | Open New Independent Zigvee Window (`File → New Window`) |
 | `⌘ \` | Show / Hide Conversations, Folders & `#tags` Sidebar |
 | `⌥ ⌘ \` | Show / Hide Right Adaptive Model / Media Controls Panel |
-| `⇧ ⌘ I` | Open Media Manager Studio (`Tools → Media → Manager`) |
+| `⇧ ⌘ I` | Open Picture Studio (`Tools → Media → Picture Studio`) |
+| `⇧ ⌘ V` | Open Multi-Model Video Studio (`Tools → Media → Video Studio`) |
 | `⇧ ⌘ M` | Open Multi-Model Music Studio (`Tools → Media → Music Studio`) |
 | `⇧ ⌘ T` | Open Swift `.gguf` Trainer Studio (`Tools → LLM → Train`) |
 | `⌘ U` | Attach Files (Text, Code, PDF, Vision Images) |

@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[GUI Menus, Models & History|GUI-Menus-Models-and-History]]
+- [[Video Studio|Video-Studio]]
 - [[Music Studio|Music-Studio]]
 - [[Markdown Memory System|Markdown-Memory-System]]
 - [[Tools and Safety|Tools-and-Safety]]
