@@ -31,6 +31,13 @@ zigvee [options] [prompt...]
 | `--mcp-upstream <url>` | Optional upstream OpenAI/Ollama server URL to proxy |
 | `--image-model <path>` | Optional diffusion model (`.gguf`/`.safetensors`) for MCP `/v1/images/generations` & `generate_image` |
 | `--image-models-dir <dir>` | Optional directory containing image diffusion models for `--serve-mcp` |
+| `--serve-web` | Run the built-in 100% Swift HTTP/1.1 static web server (`.html`, `.css`, `.js`, `.svg`, `.dmg`, `.zip`) and optional SQLite JSON REST API |
+| `--web-host <ip>` | Bind host for `--serve-web` (default: `0.0.0.0`) |
+| `--web-port <port>` | Bind port for `--serve-web` (default: `8080`) |
+| `--web-root <dir>` | Root directory to serve static files from (default: current directory) |
+| `--web-db <path>` | Enable SQLite WAL database & authenticated `/api/*` REST endpoints (`POST /api/auth/login`, `POST/GET/PUT/DELETE /api/data[/:collection[/:id]]`, `GET /api/collections`, password-protected `/api-docs.html`). Also supports `ZIGVEE_WEB_DB` env var. |
+| `--api-user <user>` | Seed/update API account username in SQLite (`ZIGVEE_API_USER` env var recommended for systemd) |
+| `--api-password <pass>` | Seed/update API account password hashed with salted PBKDF2-HMAC-SHA256 in SQLite (`ZIGVEE_API_PASSWORD` env var recommended for systemd) |
 | `--stats` | Show token/second timing stats after replies |
 | `-v, --verbose` | Show verbose `llama.cpp` loading logs |
 | `--version` | Show app version & developer metadata |

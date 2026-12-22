@@ -16,14 +16,14 @@ Choose a scheme:
 - **`ZigveeGUI` + `⌘R`** — Build & launch **`Zigvee.app`** (SwiftUI GUI).
 - **`zigvee` + `⌘R`** — Build **`zigvee`** CLI and launch it in a clean macOS Terminal window.
 - **`zigvee (LLDB)` + `⌘R`** — Debug the CLI directly inside Xcode with breakpoints.
-- **`⌘U` (any scheme)** — Run all **73 macOS XCTest** unit & regression tests.
+- **`⌘U` (any scheme)** — Run all **74 macOS XCTest** unit & regression tests.
 
 ## Building & Installing from Terminal (macOS)
 
 ```sh
 cd ~/Code/zigvee
 
-# 1. Run all 73 macOS unit & regression tests
+# 1. Run all 74 macOS unit & regression tests
 xcodebuild test -project Zigvee.xcodeproj -scheme zigvee -destination 'platform=macOS,arch=arm64'
 
 # 2. Build & install Zigvee.app
@@ -49,16 +49,16 @@ swift build -c release
 .build/release/zigvee --serve-mcp --port 8090 --ctx-size 4096
 ```
 
-## Test Suite Overview (78 Automated Tests)
+## Test Suite Overview (80 Automated Tests)
 
-### macOS XCTest Suite (`zigveeTests` — 73 Tests)
+### macOS XCTest Suite (`zigveeTests` — 74 Tests)
 - **`MusicStudioTests` (15 tests)** — Multi-model Music Studio catalog & duration bounds (`ACE-Step Turbo/Base/SFT`, `Stable Audio Open Small`, `MusicGen Small`, `DiffRhythm`, `Google Lyria 4/3.5/3 Pro/3 Clip`, `MCP`), Qwen3 BPE & T5 Unigram tokenizers, `silence_latent.pt` ZIP loader, fade/normalize audio DSP, Zigvee presets & Singer Profile persistence, **Video Studio** catalog, persistence & live 1280×720 H.264 Metal `.mp4` render verification, plus opt-in live Apple Silicon Metal music generation tests (`ZIGVEE_RUN_LIVE_MUSIC_TEST=1`, `ZIGVEE_RUN_LIVE_STABLE_AUDIO=1`, `ZIGVEE_RUN_LIVE_MUSICGEN=1`).
 - **`CLIOptionsTests` (9 tests)** — Argument parsing, `--` passthrough, `--serve-mcp`, temperature/URL/context validation, version metadata.
 - **`ToolsTests` (9 tests)** — `write_file` (including parent-is-a-file guard), `read_file` line ranges, `list_dir` sorting, `run_command` stdout/stderr/exit codes, previews, confirmation prompts.
 - **`MemoryStoreTests` (19 tests)** — `MEMORY.md` & topic `.md` creation, path-traversal blocking (`../`), `forget_memory`, context truncation guard, full tool workflow, `ChatHistoryStore` session/tool-log persistence & `.md`/`.json` import/export, nested color-coded folders (`FolderTabColorPreset` / `colorHex`), `#tag` persistence & filtering, `StorageLocations` persistence, `SubConversation` & `WorkspaceStateStore` persistence, Cross-Model context handoff, `MediaLibraryStore` & Media Mode, `VoiceController` speech sanitizer & streaming sentence buffer, `ExternalAPISettingsStore` (`0600` key storage) & Gemini/OpenAI/Claude/Nano Banana payload builders, `AgyCLIClient` NDJSON streaming & `agy models` parser, `ChatAttachment` & multimodal payload encoding, `TokenUsageLedger`, `MCPSettingsStore` & JSON-RPC / `/v1/images/generations` endpoints, plus full Swift `.gguf` training → GGUF v3 export → `NativeLlamaActor` Metal load & inference round-trip.
 - **`QwenChatFormatterTests` (7 tests)** — Multi-model chat template auto-detection & rendering (`Qwen/ChatML`, `Google Gemma`, `Microsoft Phi-4`, `Llama 3`), thinking mode, streaming `<think>` splitter, XML & JSON `<tool_call>` parsing, truncated `<tool_call>` stripping.
 - **`ChatClientTests` (4 tests)** — SSE streaming, chunked tool-call reassembly, HTTP & SSE error surfacing.
-- **`AgentAndServerTests` (8 tests)** — `ModelStore`, `ConversationStore`, stats formatting, multi-round `TurnRunner` tool loops.
+- **`AgentAndServerTests` (9 tests)** — `ModelStore`, `ConversationStore`, stats formatting, multi-round `TurnRunner` tool loops, and **Web Server SQLite JSON REST API** (Basic Auth, Bearer login, PBKDF2 hashing, CRUD, and password-protected `/api-docs`).
 
-### Linux SwiftPM Suite (`ZigveeCoreTests` — 5 Tests)
-- Cross-platform CLI parsing, Markdown memory & tool execution, and 100% Swift MCP Server JSON-RPC / OpenAI-compatible HTTP routes & image generation endpoint validation.
+### Linux SwiftPM Suite (`ZigveeCoreTests` — 6 Tests)
+- Cross-platform CLI parsing, Markdown memory & tool execution, 100% Swift MCP Server JSON-RPC / OpenAI-compatible HTTP routes, static web server rendering, and **SQLite JSON REST API + protected `/api-docs`** authentication & CRUD.
